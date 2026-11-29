@@ -1,6 +1,6 @@
 # rianfernandes.com.br
 
-Site do Rian pra **dono de clínica**: destino do link da bio e lugar onde o lead confere quem é o Rian antes de responder o WhatsApp. É AI-Ready de verdade, porque ele mesmo é a prova do que é vendido. Visual no sistema Edição (`segundo-cerebro/conteudo/identidade-visual.md`), texto na voz do Rian (`conteudo/a-voz-do-rian.md`). **Sem preço**: preço só na proposta.
+Site do Rian pra **dono de pequeno negócio** (clínica, consultório, escritório, serviço local): destino do link da bio e lugar onde o lead confere quem é o Rian antes de responder o WhatsApp. É AI-Ready de verdade, porque ele mesmo é a prova do que é vendido. Visual no sistema Edição (`segundo-cerebro/conteudo/identidade-visual.md`), texto na voz do Rian (`conteudo/a-voz-do-rian.md`). **Sem preço**: preço só na proposta.
 
 ## Páginas
 
@@ -32,7 +32,7 @@ BASE_PATH=/site/ npm run build      # se publicar em rianfernandesdev.github.io/
 O push na `main` publica no GitHub Pages pelo `.github/workflows/pages.yml` (Settings → Pages → Source: **GitHub Actions**). As variáveis `BASE_PATH` e `INDEXAR` vão no passo de build do workflow.
 
 ## Trocar coisas
-- **Foto:** pôr o arquivo em `public/img/rian.webp` (4:5, uns 800×1000) e trocar o conteúdo do `<div class="foto-img" data-foto>` em `index.html` por `<img src="{{base}}img/rian.webp" width="800" height="1000" alt="Rian Fernandes">`.
+- **Fotos:** `public/img/rian.webp` (topo, 800×1000) e `public/img/rian-conedi.webp` ("Quem faz", 720×900), as duas em 4:5. Pra trocar, substitui o arquivo com o mesmo nome e a mesma proporção.
 - **WhatsApp ou mensagem pronta:** links `wa.me` em `partes/` e nos botões de cada página.
 - **Raio-X de exemplo:** gerado pelo `comercial/lead-hunter/src/raiox.mjs` com a "Clínica Exemplo" (fictícia), convertido pra `public/img/raio-x-exemplo.webp`.
 - **Capas dos showcases:** copiadas de `showcases/public/capas/`.

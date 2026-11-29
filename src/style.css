@@ -132,7 +132,6 @@ main > section, .rodape { padding: var(--secao) var(--margem) 0; max-width: calc
   aspect-ratio: 4 / 5; background: #2a2724; display: grid; place-items: center; overflow: hidden;
 }
 .foto-img img { width: 100%; height: 100%; object-fit: cover; }
-.foto-iniciais { font: 400 96px/1 var(--f-titulo); color: var(--papel); opacity: .9; }
 .foto figcaption { font: 600 13px/1.3 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; margin-top: 14px; display: grid; gap: 2px; }
 .foto figcaption span { color: var(--cinza-papel); font-weight: 400; }
 @media (min-width: 900px) {
@@ -225,6 +224,10 @@ main > section, .rodape { padding: var(--secao) var(--margem) 0; max-width: calc
 }
 
 /* sobre */
+.sobre-grade { display: grid; gap: 48px; align-items: center; }
+.foto-evento { width: min(300px, 72vw); justify-self: center; padding: 12px 12px 14px; transform: rotate(-2deg); }
+.foto-evento figcaption { font: 600 26px/1 var(--f-mao); color: var(--laranja-escuro); margin-top: 10px; transform: rotate(-2deg); }
+@media (min-width: 900px) { .sobre-grade { grid-template-columns: 1fr 320px; gap: 72px; } .foto-evento { width: 100%; } }
 .sobre-texto { display: grid; gap: 20px; max-width: 40em; color: var(--cinza); font-size: clamp(17px, 1.1vw + 12px, 21px); }
 .sobre-texto .mao { margin-top: 10px; }
 
