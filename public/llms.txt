@@ -1,0 +1,20 @@
+# Rian Fernandes
+
+> Desenvolvedor em Porto Alegre (RS). Faz clínicas (odontologia e estética) aparecerem e serem descritas certo no Google, no resumo de IA do Google e nas IAs de conversa (ChatGPT, Gemini, Claude). CNPJ 62.093.311/0001-08.
+
+Atende clínicas em Porto Alegre. O primeiro contato é um Raio-X grátis: as 6 perguntas que um paciente faria pras IAs sobre a clínica, mais o teste do site no PageSpeed do Google. Preço só na proposta, por escrito. Não promete posição no Google nem citação em IA (obrigação de meio).
+
+## Serviços
+
+- [Presença AI-Ready](https://rianfernandes.com.br/presenca-ai-ready/): Perfil da Empresa no Google, consistência de cadastros, até 5 páginas de serviço com perguntas frequentes, dados estruturados, robôs das IAs liberados e acompanhamento mensal com relatório. Só pra site em que dá pra mexer no código.
+- [Site AI-Ready](https://rianfernandes.com.br/site-ai-ready/): site feito do zero em código, com 3D na abertura, 90+ no PageSpeed mobile, até 5 páginas de serviço. Hospedagem e domínio no nome do cliente; o código passa pro cliente na quitação.
+
+## Exemplos
+
+- [Showcases](https://rianfernandesdev.github.io/showcases/): sites de demonstração com empresas fictícias (odontologia, estética e energia solar).
+
+## Contato
+
+- WhatsApp: +55 51 98213-5611
+- E-mail: rian@rianfernandes.com.br
+- Instagram: https://www.instagram.com/rianfernandesdev/
