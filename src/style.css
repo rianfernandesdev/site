@@ -279,6 +279,12 @@ main > section, .rodape { padding: var(--secao) var(--margem) 0; max-width: calc
 .lista-fora { color: var(--cinza); max-width: 44em; }
 .lista-fora strong { color: var(--gelo); }
 
+/* privacidade */
+.texto-legal { max-width: 44em; display: grid; gap: 16px; color: var(--cinza); }
+.texto-legal h2 { font: 400 clamp(22px, 1.4vw + 16px, 28px)/1.1 var(--f-titulo); color: var(--gelo); margin-top: 24px; }
+.texto-legal ul { display: grid; gap: 10px; padding-left: 20px; list-style: disc; }
+.texto-legal a, .legal a { color: var(--gelo); text-decoration: underline; text-underline-offset: 3px; }
+
 /* 404 */
 .erro { min-height: 60vh; display: grid; align-content: center; gap: 24px; }
 

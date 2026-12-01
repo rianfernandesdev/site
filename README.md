@@ -9,6 +9,7 @@ Site do Rian pra **dono de pequeno negócio** (clínica, consultório, escritór
 | `/` | Topo com foto e WhatsApp, o problema (ilustração de resposta de IA com nomes tarjados), os 2 serviços, como funciona, exemplos (Raio-X fictício + showcases), quem faz, perguntas e contato |
 | `/presenca-ai-ready/` | O que entra, como tu vê que funcionou, o que não entra, perguntas |
 | `/site-ai-ready/` | O que entra, como é a entrega, o que não entra, perguntas |
+| `/privacidade/` | Política de privacidade do site e do app Claude Agendas (login do Google pras agendas no Claude Code); o link dela vai no Branding do Google Cloud |
 | `404.html` | Página não encontrada |
 
 Cabeçalho, rodapé e preload das fontes ficam em `partes/` e entram em todas as páginas no build (`<!--parte:nome-->`). Links internos usam `{{base}}`.

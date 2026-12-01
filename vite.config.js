@@ -36,6 +36,7 @@ export default defineConfig({
         main: page('./index.html'),
         presenca: page('./presenca-ai-ready/index.html'),
         site: page('./site-ai-ready/index.html'),
+        privacidade: page('./privacidade/index.html'),
         erro: page('./404.html'),
       },
     },
