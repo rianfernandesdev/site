@@ -36,6 +36,7 @@ O push na `main` publica no GitHub Pages pelo `.github/workflows/pages.yml` (Set
 ## Trocar coisas
 - **Fotos:** `public/img/rian.webp` (topo, 800×1000) e `public/img/rian-conedi.webp` ("Quem faz", 720×900), as duas em 4:5. Pra trocar, substitui o arquivo com o mesmo nome e a mesma proporção.
 - **WhatsApp ou mensagem pronta:** links `wa.me` em `partes/` e nos botões de cada página.
+- **Atalho da bio:** `rianfernandes.com.br/whatsapp` (`public/whatsapp/index.html`) abre o WhatsApp com "Oi Rian, vim pelo Instagram e quero o Raio-X do meu negócio." Existe porque o Instagram estraga os códigos do link `wa.me`. Fora do sitemap e com `noindex`.
 - **Raio-X de exemplo:** gerado pelo `comercial/lead-hunter/src/raiox.mjs` com a "Clínica Exemplo" (fictícia), convertido pra `public/img/raio-x-exemplo.webp`.
 - **Capas dos showcases:** copiadas de `showcases/public/capas/`.
 - **Página nova:** criar a pasta com `index.html`, registrar em `vite.config.js` (`rollupOptions.input`) e no `public/sitemap.xml`.
