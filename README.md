@@ -29,7 +29,9 @@ npm run build                       # prévia: com noindex
 INDEXAR=1 npm run build             # domínio: sem noindex
 BASE_PATH=/site/ npm run build      # se publicar em rianfernandesdev.github.io/site/
 ```
-O push na `main` publica no GitHub Pages pelo `.github/workflows/pages.yml` (Settings → Pages → Source: **GitHub Actions**). As variáveis `BASE_PATH` e `INDEXAR` vão no passo de build do workflow.
+O push na `main` publica no GitHub Pages pelo `.github/workflows/pages.yml` (Settings → Pages → Source: **GitHub Actions**), em **rianfernandes.com.br** (`public/CNAME`, custom domain no Settings → Pages). O workflow builda com `BASE_PATH=/` e `INDEXAR=1`.
+
+**DNS (Hostinger, 01/12/2026):** 4 registros A no `@` pros IPs do GitHub Pages (185.199.108-111.153), `www` em CNAME pra `rianfernandesdev.github.io`. E-mail no Google Workspace: `MX @ SMTP.GOOGLE.COM` e SPF `v=spf1 include:_spf.google.com ~all`. Ficam também a verificação do Google, a do `openai-business-profile` e o `_dmarc`.
 
 ## Trocar coisas
 - **Fotos:** `public/img/rian.webp` (topo, 800×1000) e `public/img/rian-conedi.webp` ("Quem faz", 720×900), as duas em 4:5. Pra trocar, substitui o arquivo com o mesmo nome e a mesma proporção.

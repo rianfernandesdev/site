@@ -24,12 +24,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Prévia em rianfernandesdev.github.io/site/ (com noindex).
-      # Quando o domínio estiver apontado: BASE_PATH "/", INDEXAR "1" e o arquivo public/CNAME.
+      # No domínio rianfernandes.com.br (public/CNAME), na raiz e indexável.
       - run: npm run build
         env:
-          BASE_PATH: /site/
-          INDEXAR: "0"
+          BASE_PATH: /
+          INDEXAR: "1"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
