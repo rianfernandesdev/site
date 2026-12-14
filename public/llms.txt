@@ -1,13 +1,15 @@
 # Rian Fernandes
 
-> Desenvolvedor em Porto Alegre (RS). Faz pequenos negócios (clínicas, consultórios, escritórios e serviços locais) aparecerem e serem descritos certo no Google, no resumo de IA do Google e nas IAs de conversa (ChatGPT, Gemini, Claude). CNPJ 62.093.311/0001-08.
+> Desenvolvedor em Porto Alegre (RS). Monta o Perfil da Empresa no Google e faz sites do zero em código pra pequenos negócios (clínicas, consultórios, escritórios e serviços locais). CNPJ 62.093.311/0001-08.
 
-Atende em Porto Alegre. O primeiro contato é um Raio-X grátis: as 6 perguntas que um cliente faria pras IAs sobre o negócio, mais o teste do site no PageSpeed do Google. Preço só na proposta, por escrito. Não promete posição no Google nem citação em IA (obrigação de meio).
+Atende em Porto Alegre, por vídeo ou pessoalmente. O primeiro passo é uma conversa de 20 minutos, sem compromisso. Preço só na conversa e na proposta, por escrito. Não promete posição no Google nem citação em IA (obrigação de meio).
 
 ## Serviços
 
-- [Presença AI-Ready](https://rianfernandes.com.br/presenca-ai-ready/): Perfil da Empresa no Google, consistência de cadastros, até 5 páginas de serviço com perguntas frequentes, dados estruturados, robôs das IAs liberados e acompanhamento mensal com relatório. Só pra site em que dá pra mexer no código.
-- [Site AI-Ready](https://rianfernandes.com.br/site-ai-ready/): site feito do zero em código, com 3D na abertura, 90+ no PageSpeed mobile, até 5 páginas de serviço. Hospedagem e domínio no nome do cliente; o código passa pro cliente na quitação.
+- [Perfil do Google](https://rianfernandes.com.br/perfil-do-google/): monta ou arruma o Perfil da Empresa no Google (categorias, serviços, descrição, horário, fotos e links), confere nome, endereço e telefone no Google, no site e nas redes, e entrega roteiro de avaliações e relatório de antes e depois. Não depende do site. Até 10 dias úteis.
+- [Site](https://rianfernandes.com.br/site/): site feito do zero em código, com 3D opcional na abertura, 90+ no PageSpeed mobile e até 5 páginas de serviço. Hospedagem e domínio no nome do cliente; o código passa pro cliente na quitação. Até 20 dias úteis.
+- Site + Perfil do Google: os dois juntos, com os mesmos dados.
+- Plano mensal (opcional, depois da entrega): responde avaliações, atualiza o perfil e cuida do site feito por ele. Sem fidelidade. Não inclui postagens.
 
 ## Exemplos
 
@@ -18,3 +20,4 @@ Atende em Porto Alegre. O primeiro contato é um Raio-X grátis: as 6 perguntas 
 - WhatsApp: +55 51 98213-5611
 - E-mail: rian@rianfernandes.com.br
 - Instagram: https://www.instagram.com/rianfernandesdev/
+- TikTok: https://www.tiktok.com/@rianfernandesdev

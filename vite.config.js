@@ -34,9 +34,10 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: page('./index.html'),
-        presenca: page('./presenca-ai-ready/index.html'),
-        site: page('./site-ai-ready/index.html'),
+        perfil: page('./perfil-do-google/index.html'),
+        site: page('./site/index.html'),
         privacidade: page('./privacidade/index.html'),
+        agendas: page('./claude-agendas/index.html'),
         erro: page('./404.html'),
       },
     },
