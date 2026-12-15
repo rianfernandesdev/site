@@ -232,7 +232,7 @@ main > section, .rodape { padding: var(--secao) var(--margem) 0; max-width: calc
 .foto-evento figcaption { font: 600 26px/1 var(--f-mao); color: var(--laranja-escuro); margin-top: 10px; transform: rotate(-2deg); }
 @media (min-width: 900px) { .sobre-grade { grid-template-columns: 1fr 320px; gap: 72px; } .foto-evento { width: 100%; } }
 .sobre-texto { display: grid; gap: 20px; max-width: 40em; color: var(--cinza); font-size: clamp(17px, 1.1vw + 12px, 21px); }
-.sobre-texto .mao { margin-top: 10px; }
+.sobre-texto .mao { margin-top: 30px; }
 
 /* faq */
 .faq-lista { max-width: 860px; border-top: 1px solid var(--linha); }
