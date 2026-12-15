@@ -145,19 +145,19 @@ main > section, .rodape { padding: var(--secao) var(--margem) 0; max-width: calc
 .chat-rotulo { font: 500 11px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--cinza-papel); margin-bottom: 18px; }
 .busca {
   background: #fff; border: 1px solid rgba(20, 20, 20, .18); border-radius: 999px;
-  padding: 12px 20px; font-size: 16px; margin-bottom: 30px;
+  padding: 12px 20px; font-size: 16px; margin-bottom: 38px;
 }
 .lugares { display: grid; gap: 16px; font-size: 16px; }
 .lugares li { display: grid; gap: 6px; }
 .lugares li > .tarja { max-width: 80%; }
 .nota { font-size: 14px; color: var(--cinza-papel); }
 .tarja { display: inline-block; vertical-align: -2px; width: var(--w); max-width: 48%; height: 1em; background: var(--tinta); }
-.circulo { position: relative; }
-.chat .elipse { position: absolute; inset: -16px -12px -14px -18px; width: calc(100% + 30px); height: calc(100% + 30px); pointer-events: none; overflow: visible; }
+.circulo { position: relative; width: min(100%, 16em); padding: 12px 0 6px 14px; font-size: 16px; }
+.chat .elipse { position: absolute; left: -20px; top: -20px; width: calc(100% + 44px); height: calc(100% + 40px); pointer-events: none; overflow: visible; }
 .elipse path { fill: none; stroke: var(--laranja); stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 3000; stroke-dashoffset: 3000; vector-effect: non-scaling-stroke; transition: stroke-dashoffset 1.4s cubic-bezier(.6, 0, .2, 1) .3s; }
 .elipse path + path { stroke-width: 2.2; transition-delay: .6s; }
 .chat.is-in .elipse path, html:not(.js) .elipse path { stroke-dashoffset: 0; }
-.chat .mao { margin-top: 26px; }
+.chat .mao { margin-top: 40px; }
 .pontos { display: grid; gap: 28px; counter-reset: p; align-content: center; }
 .pontos li { color: var(--cinza); padding-left: 52px; position: relative; }
 .pontos li::before {
